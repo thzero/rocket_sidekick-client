@@ -28,13 +28,13 @@
   },
   "dependencies": {
     "@mdi/font": "^7.4.47",
-    "@thzero/library_client": "^0.19.14",
+    "@thzero/library_client": "^0.19.15",
     "@thzero/library_client_firebase": "^0.19.14",
     "@thzero/library_client_firebase_vue": "^0.19.9",
     "@thzero/library_client_service_rest_fetch": "^0.19.8",
-    "@thzero/library_client_vue3": "^0.19.16",
-    "@thzero/library_client_vue3_store_pinia": "^0.19.12",
-    "@thzero/library_client_vue3_vuetify3": "^0.19.15",
+    "@thzero/library_client_vue3": "^0.19.17",
+    "@thzero/library_client_vue3_store_pinia": "^0.19.13",
+    "@thzero/library_client_vue3_vuetify3": "^0.19.16",
     "@thzero/library_common": "^0.19.11",
     "@vue-leaflet/vue-leaflet": "^0.10.1",
     "async-mutex": "^0.5.0",
@@ -45,10 +45,10 @@
     "mathjs": "^15.3.0",
     "papaparse": "^5.7.1",
     "rocket_sidekick_common": "^0.0.90",
-    "sheetjs": "https://cdn.sheetjs.com/xlsx-0.20.1/xlsx-0.20.1.tgz",
+    "sheetjs": "https://cdn.sheetjs.com/xlsx-0.20.3/xlsx-0.20.3.tgz",
     "thenby": "^1.4.1",
     "vuetify": "^4.4.0",
-    "xlsx": "https://cdn.sheetjs.com/xlsx-0.20.1/xlsx-0.20.1.tgz"
+    "xlsx": "https://cdn.sheetjs.com/xlsx-0.20.3/xlsx-0.20.3.tgz"
   },
   "devDependencies": {
     "@alienfast/i18next-loader": "^2.0.2",
