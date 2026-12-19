@@ -21,8 +21,6 @@ firebase-debug.log*
 *.sln
 *.sw?
 
-.**/
-
 .env
 .env.*
 .env*
